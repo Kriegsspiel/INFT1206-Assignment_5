@@ -293,3 +293,23 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+/* Accessible audio transcript */
+
+details {
+  font-size: 1.6rem;
+  margin: 20px 0;
+  padding: 10px;
+  background-color: #dde;
+  color: #2a2a2a;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+summary:focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 3px;
+}
