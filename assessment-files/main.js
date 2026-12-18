@@ -1,3 +1,10 @@
+/*
+Name: Olivier J.R Blot-Fouche
+File: main.js
+Date: 17 December 2026
+Description: Handles comment visibility and submission.
+*/
+
 // functionality for showing/hiding the comments section
 
 const showHideBtn = document.querySelector('.show-hide');
