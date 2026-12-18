@@ -255,3 +255,21 @@ audio {
 .comment-container li p:nth-child(2) {
   flex: 5;
 }
+
+/* Accessibility improvements */
+
+button, input {
+  font-family: 'Open Sans Condensed', sans-serif;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 3px;
+}
+
+.comment-form label {
+  font-weight: bold;
+  margin-right: 1rem;
+}
